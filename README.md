@@ -142,8 +142,3 @@ The AI feedback is structured as a [`Feedback`](types/index.d.ts) object, with s
 5. Open a Pull Request
 
 ---
-
-## 🙋 More Resources
-
-- [Puter.js Documentation](https://puter.com/docs)
-- [React Router Docs](https://reactrouter.com/)
